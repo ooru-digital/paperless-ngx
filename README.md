@@ -15,6 +15,39 @@
 
 <!-- omit in toc -->
 
+# Credissuer Deployment 
+
+Follow the steps below to deploy this system on your server.
+
+### 1. Clone the repository
+
+```bash
+git clone git@github.com:ooru-digital/paperless-ngx.git
+cd paperless-ngx
+```
+
+### 2. Navigate to the Docker Compose directory
+
+```bash
+cd docker/compose
+```
+
+### 3. Update environment configuration
+
+Edit the `docker-compose.env` file located in the root directory:
+
+```bash
+PAPERLESS_URL=dms.credissuer.com   # Replace with your domain
+```
+
+### 4. Start the stack
+
+Run the deployment using the PostgreSQL compose file:
+
+```bash
+docker compose -f docker-compose.postgres.yml up -d
+```
+
 # Paperless-ngx
 
 Paperless-ngx is a document management system that transforms your physical documents into a searchable online archive so you can keep, well, _less paper_.
